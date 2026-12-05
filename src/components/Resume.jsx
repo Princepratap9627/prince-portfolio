@@ -13,12 +13,12 @@ const Resume = () => {
       degree: 'B.Tech in Computer Science Engineering (Data Science)',
       institution: 'GLA University, Mathura',
       duration: '2024 - 2028',
-      status: 'Ongoing (CGPA: 6.4)',
+      status: 'Third Year Undergraduate',
     },
     skills: [
-      { category: 'AI & ML', items: 'Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn' },
-      { category: 'Web & DB Tools', items: 'HTML, CSS, React.js, Node.js, Express.js, Flask, Tailwind CSS, SQL, MongoDB, SQLite, Streamlit' },
-      { category: 'Cyber & Networks', items: 'Network Monitoring, Intrusion Detection Concepts, Packet Analysis, RBAC' }
+      { category: 'AI & ML', items: 'Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Microsoft Fabric' },
+      { category: 'Web & DB Tools', items: 'React.js, Vite, Tailwind CSS, Node.js, Express.js, Flask, Supabase, SQL, MongoDB, SQLite' },
+      { category: 'Cyber & Networks', items: 'Network Monitoring, Intrusion Detection Concepts, Packet Analysis (Scapy), RBAC' }
     ]
   };
 

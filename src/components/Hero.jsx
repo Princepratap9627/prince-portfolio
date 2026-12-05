@@ -77,7 +77,7 @@ const Hero = () => {
             <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
             <span>B.Tech CSE (Data Science)</span>
             <span className="text-zinc-600">&bull;</span>
-            <span>AI & ML Enthusiast</span>
+            <span>Microsoft DP-700 Certified</span>
           </motion.div>
 
           {/* Main Title */}
