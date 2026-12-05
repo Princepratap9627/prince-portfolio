@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Terminal, Bot, Shield, TrendingDown } from 'lucide-react';
+import { ExternalLink, Terminal, Wallet, Shield, TrendingDown } from 'lucide-react';
 import GlassCard from './GlassCard';
 
 // Custom GitHub Icon compatible with Lucide specs
@@ -74,7 +74,7 @@ const Projects = () => {
       description: 'Machine Learning based employee attrition prediction system utilizing the IBM HR Analytics dataset and Random Forest model with an interactive analytics dashboard.',
       tech: ['Python', 'Streamlit', 'Scikit-learn', 'Pandas', 'Matplotlib', 'Seaborn'],
       liveUrl: 'https://employee-attrition-risk-analysis-edqv.onrender.com/',
-      githubUrl: 'https://github.com/Princepratap9627',
+      githubUrl: 'https://github.com/Princepratap9627/employee-attrition-risk-analysis',
       glow: 'purple',
       icon: <TrendingDown className="text-primary" size={22} />,
       badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
@@ -105,13 +105,13 @@ const Projects = () => {
     },
     {
       title: 'RAKSHAK – Enterprise EDR Platform',
-      status: 'UNDER DEVELOPMENT',
+      status: 'COMPLETED',
       description: 'Enterprise Endpoint Detection and Response (EDR) platform designed as a SOC dashboard for threat logging, intrusion detection, and real-time host telemetry auditing.',
       tech: ['Python', 'Flask', 'SQLite', 'Scapy', 'JavaScript'],
-      githubUrl: 'https://github.com/Princepratap9627',
+      githubUrl: 'https://github.com/Princepratap9627/RAKSHAK-EDR',
       glow: 'cyan',
       icon: <Shield className="text-secondary" size={22} />,
-      badgeColor: 'bg-amber-500/10 text-amber-500 border-amber-500/20 animate-pulse',
+      badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
       // Visual mock: Terminal log lines
       visual: (
         <div className="w-full h-32 bg-zinc-950/70 dark:bg-black/60 rounded-xl p-4 flex flex-col border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[9px] font-mono text-left space-y-1 select-none">
@@ -127,27 +127,29 @@ const Projects = () => {
       )
     },
     {
-      title: 'PrepWise AI',
-      status: 'IN PROGRESS',
-      description: 'AI-powered platform generating technical mock interview questionnaires, dynamic resume skill extraction, and personalized DSA progress trackers.',
-      tech: ['React.js', 'Node.js', 'MongoDB', 'JavaScript'],
-      githubUrl: 'https://github.com/Princepratap9627',
+      title: 'FINORA – Finance & Budgeting Dashboard',
+      status: 'COMPLETED',
+      description: 'Multi-user personal finance and reconciliation app (INR) with Supabase Auth, PostgreSQL RLS, budgets, goals, udhaar tracker, and receipt OCR.',
+      tech: ['React', 'Vite', 'Tailwind', 'Supabase', 'Recharts', 'Tesseract.js'],
+      githubUrl: 'https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard',
       glow: 'purple',
-      icon: <Bot className="text-primary" size={22} />,
-      badgeColor: 'bg-cyan-500/10 text-cyan-500 border-cyan-500/20',
-      // Visual mock: Chat interface
+      icon: <Wallet className="text-primary" size={22} />,
+      badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
+      // Visual mock: Finance summary card
       visual: (
         <div className="w-full h-32 bg-zinc-950/40 dark:bg-black/40 rounded-xl p-4 flex flex-col justify-between border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[9px] font-mono text-left select-none">
           <div className="flex justify-between items-center border-b border-zinc-800 pb-1.5">
-            <span className="text-secondary font-bold uppercase tracking-wider">AI Coach Panel</span>
-            <span className="text-zinc-600">SESSION Active</span>
+            <span className="text-secondary font-bold uppercase tracking-wider">FINORA · INR LEDGER</span>
+            <span className="text-emerald-400">RLS ACTIVE</span>
           </div>
-          <div className="flex flex-col space-y-2 py-2.5">
-            <div className="self-start bg-zinc-800/60 dark:bg-zinc-900/60 rounded-lg p-2 max-w-[85%] text-zinc-300">
-              Q: Explain the time complexity of QuickSort.
+          <div className="flex flex-col space-y-2 py-2">
+            <div className="flex justify-between bg-zinc-800/50 rounded-lg px-2.5 py-1.5 text-zinc-300">
+              <span>Safe-to-Spend</span>
+              <span className="text-emerald-400 font-bold">₹14,250</span>
             </div>
-            <div className="self-end bg-primary/20 rounded-lg p-2 max-w-[85%] text-zinc-200 border border-primary/20">
-              A: Average is O(N log N). Worst case is O(N²)...
+            <div className="flex justify-between bg-primary/15 rounded-lg px-2.5 py-1.5 text-zinc-200 border border-primary/20">
+              <span>OCR Receipt Match</span>
+              <span className="text-secondary">VERIFIED</span>
             </div>
           </div>
         </div>
