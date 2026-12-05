@@ -12,22 +12,22 @@ const Skills = () => {
       skills: ['Python', 'Java', 'SQL', 'JavaScript'],
     },
     {
-      category: 'AI / ML',
+      category: 'AI / ML & Data',
       icon: <BrainCircuit className="text-secondary" size={20} />,
       glow: 'cyan',
-      skills: ['Pandas', 'NumPy', 'Scikit-Learn', 'Matplotlib', 'Seaborn'],
+      skills: ['Pandas', 'NumPy', 'Scikit-Learn', 'Matplotlib', 'Seaborn', 'Microsoft Fabric'],
     },
     {
       category: 'Web Development',
       icon: <Globe className="text-primary" size={20} />,
       glow: 'purple',
-      skills: ['HTML', 'CSS', 'React.js', 'Node.js', 'Express.js', 'Flask', 'Tailwind CSS'],
+      skills: ['HTML', 'CSS', 'React.js', 'Vite', 'Node.js', 'Express.js', 'Flask', 'Tailwind CSS', 'Recharts'],
     },
     {
-      category: 'Tools',
+      category: 'Tools & Security',
       icon: <Wrench className="text-secondary" size={20} />,
       glow: 'cyan',
-      skills: ['MongoDB', 'SQLite', 'Streamlit', 'Git', 'GitHub', 'VS Code'],
+      skills: ['Supabase', 'MongoDB', 'SQLite', 'Scapy', 'Tesseract.js', 'Streamlit', 'Git', 'GitHub'],
     },
   ];
 

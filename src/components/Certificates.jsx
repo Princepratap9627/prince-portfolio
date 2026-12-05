@@ -9,39 +9,39 @@ const Certificates = () => {
   const certificatesData = [
     {
       id: 'cert-1',
-      title: 'Machine Learning Specialization',
-      issuer: 'Stanford Online & DeepLearning.AI',
-      date: 'Dec 2024',
-      credId: 'ML-99281-SDAI',
+      title: 'Fabric Data Engineer Associate (DP-700)',
+      issuer: 'Microsoft Certified',
+      date: '2026',
+      credId: 'DP-700',
       glow: 'purple',
-      details: 'Comprehensive 3-course curriculum covering Supervised Learning (Linear Regression, Logistic Regression, Neural Networks), Unsupervised Learning (Clustering, PCA, Anomaly Detection), and Recommender Systems / Reinforcement Learning.'
+      details: 'Microsoft Certified Fabric Data Engineer Associate covering end-to-end analytics solutions, lakehouse architecture, data ingestion pipelines, real-time intelligence, and governance in Microsoft Fabric.'
     },
     {
       id: 'cert-2',
-      title: 'Google Cybersecurity Professional',
-      issuer: 'Google Career Certificates',
-      date: 'May 2025',
-      credId: 'SEC-GGL-8472-SEC',
+      title: 'Data Science Essentials with Python',
+      issuer: 'Cisco Networking Academy',
+      date: '2025',
+      credId: 'Cisco NetAcad',
       glow: 'cyan',
-      details: 'Focuses on security fundamentals, network security audits, vulnerability scanning using tools like Wireshark and tcpdump, security intelligence systems (SIEM), and Python coding for security automation.'
+      details: 'Hands-on training in Python data analysis, data cleaning, exploratory data analysis, visualization, and core statistical workflows for applied data science.'
     },
     {
       id: 'cert-3',
-      title: 'Data Science & Analytics Professional',
-      issuer: 'IBM',
-      date: 'Mar 2025',
-      credId: 'DS-IBM-7492-ANL',
+      title: 'Software Engineering',
+      issuer: 'NPTEL',
+      date: '2025',
+      credId: 'NPTEL Certified',
       glow: 'purple',
-      details: 'In-depth training in Python data science libraries (Pandas, NumPy, Matplotlib, Seaborn), SQL database querying, data cleansing architectures, and dashboard construction.'
+      details: 'Covered Software Development Life Cycle (SDLC), requirement engineering, software design principles, testing methodologies, and structured project workflows.'
     },
     {
       id: 'cert-4',
-      title: 'Neural Networks & Deep Learning',
-      issuer: 'DeepLearning.AI',
-      date: 'Feb 2025',
-      credId: 'DL-AI-3948-NN',
+      title: 'Management Information System',
+      issuer: 'NPTEL',
+      date: '2025',
+      credId: 'NPTEL Certified',
       glow: 'cyan',
-      details: 'Theoretical foundations and practical implementation of Deep Neural Networks, backpropagation algorithms, vectorization, hyperparameter tuning, and regularization techniques.'
+      details: 'Explored enterprise information systems, decision support, database management workflows, and alignment of IT systems with organizational operations.'
     }
   ];
 
