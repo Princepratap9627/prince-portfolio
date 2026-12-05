@@ -12,12 +12,12 @@ Inspired by the design aesthetics of **Apple**, **Linear**, **Arc Browser**, and
 2.  **Cinematic Loading Reveal**: An elegant 1.5-second intro splash with glowing typography and progress animations, showing name, focus areas, and status.
 3.  **3D Liquid Glass Orb**: A math-driven interactive 3D bubble rendered on HTML5 Canvas using sine-wave displacement, specular reflections, glass refraction layers, and mouse-displacement physics.
 4.  **Raycast-style Floating Header**: A glassmorphic navigation dock that automatically transitions from transparent to blurred glass on viewport scroll. Includes a light/dark mode theme toggle.
-5.  **3D Tilt Project Cards**: Linear-styled project grid showing detailed summaries for:
-    *   **Employee Attrition Prediction System** (ML Risk Analyzer with interactive visual layouts)
-    *   **RAKSHAK** (Enterprise Endpoint Detection & Response platform SOC telemetry visual)
-    *   **PrepWise AI** (AI Interview Coach prompt dialog panel)
+5.  **3D Tilt Project Cards**: Linear-styled project grid showing detailed summaries and repo links for:
+    *   **Employee Attrition Prediction System** (ML Risk Analyzer with live Render deployment & visual metrics)
+    *   **RAKSHAK – Enterprise EDR Platform** (SOC monitoring dashboard & threat telemetry visual)
+    *   **FINORA – Finance & Budgeting Dashboard** (INR personal finance tracker with Supabase RLS & receipt OCR)
 6.  **Visual Resume Preview**: An interactive, high-fidelity mock PDF reader rendering B.Tech credentials, skills, and projects, coupled with tab-open and direct download controls.
-7.  **Apple Photos Certification Grid**: Clicking on any credential card animates it into a fullscreen verified badge modal utilizing Framer Motion's shared layout layout properties (`layoutId`).
+7.  **Apple Photos Certification Grid**: Clicking on any verified credential card (**Microsoft DP-700**, **Cisco Data Science**, **NPTEL**) animates it into a fullscreen badge modal utilizing Framer Motion's shared layout properties (`layoutId`).
 8.  **Premium Contact Console**: Built-in clipboard copying utility with animation states alongside spring-scaling social links.
 
 ---
