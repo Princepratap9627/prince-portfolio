@@ -6,19 +6,19 @@ import GlassCard from './GlassCard';
 const Resume = () => {
   const resumeDetails = {
     name: 'PRINCE PRATAP SINGH',
-    title: 'Computer Science Undergraduate | Data Science & ML Enthusiast',
+    title: 'B.Tech CSE (Data Science) | Microsoft DP-700 Certified',
     email: 'princepratap9627@gmail.com',
-    location: 'India',
+    location: 'Uttar Pradesh, India',
     education: {
       degree: 'B.Tech in Computer Science Engineering (Data Science)',
       institution: 'GLA University, Mathura',
       duration: '2024 - 2028',
-      status: 'Third Year Undergraduate',
+      status: 'Third Year Undergraduate · Class Representative (CR)',
     },
     skills: [
-      { category: 'AI & ML', items: 'Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Microsoft Fabric' },
-      { category: 'Web & DB Tools', items: 'React.js, Vite, Tailwind CSS, Node.js, Express.js, Flask, Supabase, SQL, MongoDB, SQLite' },
-      { category: 'Cyber & Networks', items: 'Network Monitoring, Intrusion Detection Concepts, Packet Analysis (Scapy), RBAC' }
+      { category: 'Data & BI', items: 'Python, SQL, Microsoft Fabric, Power BI, Pandas, NumPy, Scikit-learn' },
+      { category: 'Web & DB Tools', items: 'React.js, Vite, Tailwind CSS, Node.js, Express.js, Flask, Supabase, PostgreSQL, SQLite' },
+      { category: 'Cyber & Core', items: 'DSA (Java), OOP, DBMS, Scapy, Packet Analysis, Network Monitoring, RBAC' }
     ]
   };
 
@@ -117,6 +117,8 @@ const Resume = () => {
                 <div className="flex flex-wrap justify-center gap-3 text-[10px] text-zinc-500 dark:text-zinc-400 mt-2 font-mono">
                   <span>{resumeDetails.email}</span>
                   <span>&bull;</span>
+                  <span>linkedin.com/in/princepratap9627</span>
+                  <span>&bull;</span>
                   <span>github.com/Princepratap9627</span>
                   <span>&bull;</span>
                   <span>{resumeDetails.location}</span>
@@ -164,24 +166,34 @@ const Resume = () => {
                 </h3>
                 <div className="pl-4 border-l-2 border-zinc-200 dark:border-zinc-800 space-y-3">
                   <div>
-                    <h4 className="font-semibold text-zinc-900 dark:text-white text-[11px]">Employee Attrition Prediction System</h4>
+                    <h4 className="font-semibold text-zinc-900 dark:text-white text-[11px]">FINORA – Personal Budgeting &amp; Reconciliation Dashboard</h4>
                     <p className="text-[11px] text-zinc-500 dark:text-zinc-400 font-light mt-0.5">
-                      Developed predictive Random Forest model using Scikit-learn on the IBM HR Analytics dataset. Built an interactive Streamlit dashboard for risk analytics.
+                      Built a multi-user INR finance web app using React 19, Vite, Tailwind, Recharts, Tesseract.js OCR, and Supabase Auth + PostgreSQL Row Level Security.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-zinc-900 dark:text-white text-[11px]">RAKSHAK (Cybersecurity EDR)</h4>
+                    <h4 className="font-semibold text-zinc-900 dark:text-white text-[11px]">Employee Attrition Risk Analysis</h4>
                     <p className="text-[11px] text-zinc-500 dark:text-zinc-400 font-light mt-0.5">
-                      Designed a cybersecurity SOC dashboard for threat logging, intrusion detection, Scapy packet analysis, and real-time host telemetry auditing.
+                      Trained Logistic Regression (84.4% acc), Gradient Boosting, and Random Forest classifiers on IBM HR Analytics (1,470 records) served via a Flask REST dashboard.
                     </p>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-zinc-900 dark:text-white text-[11px]">PrepWise AI (Interview Coach)</h4>
+                    <h4 className="font-semibold text-zinc-900 dark:text-white text-[11px]">RAKSHAK-EDR (Cybersecurity SOC Dashboard)</h4>
                     <p className="text-[11px] text-zinc-500 dark:text-zinc-400 font-light mt-0.5">
-                      Building an AI-powered mock technical interview platform. Integrated Gemini APIs for dynamic question generation and resume skill extraction.
+                      Co-developed a Flask + SQLite EDR platform with multi-role RBAC, Scapy packet analysis, psutil host telemetry, incident actions, and CSV export.
                     </p>
                   </div>
                 </div>
+              </div>
+
+              {/* Certifications & Achievements */}
+              <div className="space-y-2">
+                <h3 className="text-[11px] font-bold text-primary dark:text-secondary uppercase tracking-widest">
+                  Certifications &amp; Honors
+                </h3>
+                <p className="pl-4 border-l-2 border-zinc-200 dark:border-zinc-800 text-[11px] text-zinc-500 dark:text-zinc-400 font-light">
+                  Microsoft Certified: Fabric Data Engineer Associate (DP-700) &bull; NPTEL ELITE MIS (IIT KGP, 76%) &bull; Cisco Data Science Essentials &bull; IIT Jodhpur Offline CTF &bull; HackIndia Spark 6 @ NIT Delhi
+                </p>
               </div>
 
             </div>

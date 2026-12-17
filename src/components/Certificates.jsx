@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Award, Calendar, ShieldCheck, X, ExternalLink } from 'lucide-react';
+import { Award, Calendar, ShieldCheck, X, ExternalLink, Trophy } from 'lucide-react';
 import GlassCard from './GlassCard';
 
 const Certificates = () => {
@@ -11,38 +11,56 @@ const Certificates = () => {
       id: 'cert-1',
       title: 'Fabric Data Engineer Associate (DP-700)',
       issuer: 'Microsoft Certified',
-      date: '2026',
-      credId: 'DP-700',
+      date: 'Dec 2026',
+      credId: '4C9895ECAE543B8C',
       glow: 'purple',
-      details: 'Microsoft Certified Fabric Data Engineer Associate covering end-to-end analytics solutions, lakehouse architecture, data ingestion pipelines, real-time intelligence, and governance in Microsoft Fabric.'
+      details: 'Microsoft Certified Fabric Data Engineer Associate validating expertise in data engineering, data integration, data transformation, lakehouse architecture, and managing data solutions in Microsoft Fabric.'
     },
     {
       id: 'cert-2',
-      title: 'Data Science Essentials with Python',
-      issuer: 'Cisco Networking Academy',
-      date: '2025',
-      credId: 'Cisco NetAcad',
+      title: 'Management Information System (ELITE — 76%)',
+      issuer: 'NPTEL · IIT Kharagpur',
+      date: 'Oct 2026',
+      credId: 'NPTEL26MG129S950301142',
       glow: 'cyan',
-      details: 'Hands-on training in Python data analysis, data cleaning, exploratory data analysis, visualization, and core statistical workflows for applied data science.'
+      details: 'Earned ELITE certification (76% consolidated score; 25/25 online assignments) in the 12-week Management Information System course offered by IIT Kharagpur via SWAYAM/NPTEL.'
     },
     {
       id: 'cert-3',
-      title: 'Software Engineering',
-      issuer: 'NPTEL',
-      date: '2025',
-      credId: 'NPTEL Certified',
+      title: 'Data Science Essentials with Python',
+      issuer: 'Cisco Networking Academy',
+      date: 'Oct 2026',
+      credId: '85c61196-bd7a-4eb4-afd5-87db128a4529',
       glow: 'purple',
-      details: 'Covered Software Development Life Cycle (SDLC), requirement engineering, software design principles, testing methodologies, and structured project workflows.'
+      details: 'Hands-on training in Python data analysis, data cleaning, exploratory data analysis, visualization, and core statistical workflows through Cisco Networking Academy.'
     },
     {
       id: 'cert-4',
-      title: 'Management Information System',
-      issuer: 'NPTEL',
-      date: '2025',
-      credId: 'NPTEL Certified',
+      title: 'Introduction to Data Science',
+      issuer: 'Cisco Networking Academy',
+      date: 'Jun 2026',
+      credId: '4055a15e-85c5-4124-a85f-eeec0eab1b76',
       glow: 'cyan',
-      details: 'Explored enterprise information systems, decision support, database management workflows, and alignment of IT systems with organizational operations.'
+      details: 'Completed Cisco Networking Academy foundational program covering data analytics concepts, data lifecycle workflows, and data-driven decision making.'
     }
+  ];
+
+  const honorsData = [
+    {
+      title: 'Offline Round – Capture the Flag (CTF)',
+      org: 'IIT Jodhpur',
+      detail: 'Participated in the Offline Round of Capture the Flag (CTF) cybersecurity competition organized by IIT Jodhpur (via Unstop).',
+    },
+    {
+      title: 'HackIndia Spark 6 @ Bellatrix 2026',
+      org: 'NIT Delhi',
+      detail: 'Participated in HackIndia Spark 6 hackathon hosted by National Institute of Technology (NIT), Delhi.',
+    },
+    {
+      title: 'Power BI Bootcamp & Class Representative',
+      org: 'GLA University · Apr 2026',
+      detail: 'Built Sales & Global Superstore Power BI dashboards and served as Class Representative (CR) for B.Tech CSE (Data Science).',
+    },
   ];
 
   const currentCert = certificatesData.find((c) => c.id === activeId);
@@ -111,6 +129,37 @@ const Certificates = () => {
             </GlassCard>
           </motion.div>
         ))}
+      </div>
+
+      {/* Hackathons & Achievements Strip */}
+      <div className="mt-12 text-left">
+        <div className="flex items-center space-x-3 mb-6">
+          <Trophy size={18} className="text-secondary" />
+          <h3 className="font-display font-bold text-lg text-zinc-900 dark:text-white tracking-tight">
+            Hackathons, Bootcamps &amp; Leadership
+          </h3>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {honorsData.map((honor, idx) => (
+            <GlassCard
+              key={idx}
+              glowColor={idx % 2 === 0 ? 'purple' : 'cyan'}
+              className="p-6 border border-zinc-200/10 dark:border-zinc-800/40 flex flex-col justify-between"
+            >
+              <div>
+                <span className="text-[10px] font-mono uppercase tracking-widest text-primary dark:text-secondary font-semibold">
+                  {honor.org}
+                </span>
+                <h4 className="font-display font-bold text-base text-zinc-900 dark:text-white mt-1.5 mb-2">
+                  {honor.title}
+                </h4>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed font-light">
+                  {honor.detail}
+                </p>
+              </div>
+            </GlassCard>
+          ))}
+        </div>
       </div>
 
       {/* Apple Photos inspired Fullscreen Modal */}

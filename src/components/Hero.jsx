@@ -95,9 +95,9 @@ const Hero = () => {
             variants={itemVariants}
             className="font-display font-medium text-lg sm:text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary leading-snug"
           >
-            Building AI Systems, Cybersecurity Solutions,
+            Building Data Pipelines, Machine Learning Systems,
             <br className="hidden sm:inline" />
-            and Modern Web Applications.
+            and Full-Stack Web Applications.
           </motion.h2>
 
           {/* Tagline */}
@@ -105,9 +105,9 @@ const Hero = () => {
             variants={itemVariants}
             className="text-sm sm:text-base text-zinc-500 dark:text-zinc-400 max-w-xl font-light leading-relaxed"
           >
-            Currently building AI systems, exploring Cybersecurity, and crafting modern digital experiences.
+            B.Tech CSE (Data Science) @ GLA University crafting practical analytics, FinTech, and cybersecurity tools.
             <span className="block mt-2 font-medium text-zinc-700 dark:text-zinc-300">
-              ✨ Always learning. Always building.
+              ⚡ Always learning. Always building.
             </span>
           </motion.p>
 

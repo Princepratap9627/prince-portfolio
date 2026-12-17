@@ -76,9 +76,9 @@ const Contact = () => {
     {
       name: 'LinkedIn',
       icon: <Linkedin size={22} />,
-      url: 'https://linkedin.com/in/prince-pratap-singh-48892a340',
+      url: 'https://www.linkedin.com/in/princepratap9627',
       glow: 'cyan',
-      username: 'Prince Pratap Singh',
+      username: 'in/princepratap9627',
     },
     {
       name: 'Instagram',
@@ -134,7 +134,7 @@ const Contact = () => {
                   Amazing Together.
                 </h3>
                 <p className="text-sm font-light text-zinc-500 dark:text-zinc-400 leading-relaxed max-w-md">
-                  I am always open to discussing AI, Cybersecurity, Machine Learning and innovative web applications.
+                  I am open to Data Engineering, Data Science / ML, and Software Engineering internship opportunities.
                 </p>
               </div>
 

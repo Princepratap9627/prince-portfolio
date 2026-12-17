@@ -49,21 +49,21 @@ const About = () => {
         <div className="md:col-span-7">
           <GlassCard className="text-left flex flex-col justify-between h-full space-y-6">
             <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed font-light text-sm sm:text-base">
-              I am a Computer Science student passionate about Artificial Intelligence, Machine Learning, Cybersecurity, and building modern web applications.
+              I am a third-year B.Tech Computer Science &amp; Engineering (Data Science) student at GLA University, Mathura (2024–2028) and a Microsoft Certified Fabric Data Engineer Associate (DP-700).
             </p>
             <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed font-light text-sm sm:text-base">
-              I enjoy solving real-world problems and creating intelligent systems with clean, intuitive user experiences. By combining structured data modeling with secure software architecture, I build applications that are both robust and user-centric.
+              I enjoy turning raw data and ideas into working software — from multi-user FinTech apps (FINORA) and ML risk dashboards to Power BI analytics and SOC security tools (RAKSHAK-EDR), alongside competing at NIT Delhi and IIT Jodhpur.
             </p>
             
             {/* Quick Facts Grid */}
             <div className="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-200/10">
               <div>
                 <h4 className="text-xs font-semibold text-primary uppercase tracking-widest">Focus Area</h4>
-                <p className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">Data Science & AI</p>
+                <p className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">Data Engineering &amp; ML</p>
               </div>
               <div>
-                <h4 className="text-xs font-semibold text-secondary uppercase tracking-widest">Philosophy</h4>
-                <p className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">Clean, secure code</p>
+                <h4 className="text-xs font-semibold text-secondary uppercase tracking-widest">Credentials</h4>
+                <p className="text-sm text-zinc-700 dark:text-zinc-300 font-medium">Microsoft DP-700 &amp; NPTEL ELITE</p>
               </div>
             </div>
           </GlassCard>

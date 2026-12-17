@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Terminal, Wallet, Shield, TrendingDown } from 'lucide-react';
+import { ExternalLink, Terminal, Wallet, Shield, TrendingDown, BarChart3, Gamepad2, Code2 } from 'lucide-react';
 import GlassCard from './GlassCard';
 
 // Custom GitHub Icon compatible with Lucide specs
@@ -69,10 +69,10 @@ const TiltCard = ({ children, className = '', glowColor = '' }) => {
 const Projects = () => {
   const projectsData = [
     {
-      title: 'Employee Attrition Prediction System',
+      title: 'Employee Attrition Risk Analysis',
       status: 'LIVE',
-      description: 'Machine Learning based employee attrition prediction system utilizing the IBM HR Analytics dataset and Random Forest model with an interactive analytics dashboard.',
-      tech: ['Python', 'Streamlit', 'Scikit-learn', 'Pandas', 'Matplotlib', 'Seaborn'],
+      description: 'End-to-end ML pipeline and Flask REST dashboard trained on the IBM HR Analytics dataset (1,470 records) with salary-aware feature engineering and risk driver explanations.',
+      tech: ['Python', 'Flask', 'Scikit-learn', 'Pandas', 'Matplotlib', 'Seaborn'],
       liveUrl: 'https://employee-attrition-risk-analysis-edqv.onrender.com/',
       githubUrl: 'https://github.com/Princepratap9627/employee-attrition-risk-analysis',
       glow: 'purple',
@@ -83,7 +83,7 @@ const Projects = () => {
         <div className="w-full h-32 bg-zinc-950/40 dark:bg-black/40 rounded-xl p-4 flex flex-col justify-between border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[10px] font-mono text-zinc-400">
           <div className="flex justify-between items-center pb-2 border-b border-zinc-800">
             <span>MODEL METRICS</span>
-            <span className="text-primary font-bold">ACCURACY: 91.4%</span>
+            <span className="text-primary font-bold">ACCURACY: 84.4%</span>
           </div>
           <div className="flex items-end justify-between h-14 pt-2">
             {[35, 48, 25, 62, 50, 75, 40, 85, 30, 45, 60, 52].map((val, idx) => (
@@ -154,6 +154,47 @@ const Projects = () => {
           </div>
         </div>
       )
+    },
+    {
+      title: 'Power BI Sales & Superstore Analytics',
+      status: 'COMPLETED',
+      description: 'Interactive Power BI dashboards built during GLA University Bootcamp analyzing profit margins, regional performance, and customer segments across Global Superstore datasets.',
+      tech: ['Power BI', 'DAX', 'Data Modeling', 'Data Visualization'],
+      githubUrl: 'https://www.linkedin.com/in/princepratap9627/details/featured/',
+      glow: 'cyan',
+      icon: <BarChart3 className="text-secondary" size={22} />,
+      badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
+      visual: (
+        <div className="w-full h-32 bg-zinc-950/40 dark:bg-black/40 rounded-xl p-4 flex flex-col justify-between border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[9px] font-mono text-left select-none">
+          <div className="flex justify-between items-center border-b border-zinc-800 pb-1.5">
+            <span className="text-secondary font-bold uppercase tracking-wider">GLOBAL SUPERSTORE BI</span>
+            <span className="text-zinc-400">PROFIT BY MARKET</span>
+          </div>
+          <div className="space-y-1.5 pt-1">
+            <div className="flex items-center gap-2">
+              <span className="w-16 text-zinc-400">Europe</span>
+              <div className="flex-1 h-2 bg-zinc-800 rounded-full overflow-hidden">
+                <div className="h-full bg-gradient-to-r from-primary to-secondary w-[76%]" />
+              </div>
+              <span className="text-zinc-300">30.6%</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="w-16 text-zinc-400">Asia Pac</span>
+              <div className="flex-1 h-2 bg-zinc-800 rounded-full overflow-hidden">
+                <div className="h-full bg-gradient-to-r from-primary to-secondary w-[68%]" />
+              </div>
+              <span className="text-zinc-300">27.5%</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="w-16 text-zinc-400">USCA</span>
+              <div className="flex-1 h-2 bg-zinc-800 rounded-full overflow-hidden">
+                <div className="h-full bg-gradient-to-r from-primary to-secondary w-[52%]" />
+              </div>
+              <span className="text-zinc-300">20.7%</span>
+            </div>
+          </div>
+        </div>
+      )
     }
   ];
 
@@ -198,7 +239,7 @@ const Projects = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: '-50px' }}
-        className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left"
+        className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"
       >
         {projectsData.map((project, idx) => (
           <motion.div key={idx} variants={cardReveal}>
@@ -274,6 +315,57 @@ const Projects = () => {
           </motion.div>
         ))}
       </motion.div>
+
+      {/* Additional Repositories Strip */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8 text-left">
+        <a
+          href="https://princepratap9627.github.io/2D-Car-Driving-Game/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group"
+        >
+          <GlassCard className="p-5 border border-zinc-200/10 dark:border-zinc-800/40 flex items-center justify-between hover:border-secondary/40 transition-colors">
+            <div className="flex items-center space-x-3.5">
+              <div className="p-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-800/50 text-secondary">
+                <Gamepad2 size={18} />
+              </div>
+              <div>
+                <h4 className="font-display font-bold text-sm text-zinc-900 dark:text-white group-hover:text-secondary transition-colors">
+                  2D Car Driving Game
+                </h4>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  Browser arcade dodging game (HTML5, CSS3, JS) &bull; Live on GitHub Pages
+                </p>
+              </div>
+            </div>
+            <ExternalLink size={14} className="text-zinc-400 group-hover:text-secondary transition-colors shrink-0" />
+          </GlassCard>
+        </a>
+
+        <a
+          href="https://github.com/Princepratap9627/dsa-practice"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group"
+        >
+          <GlassCard className="p-5 border border-zinc-200/10 dark:border-zinc-800/40 flex items-center justify-between hover:border-primary/40 transition-colors">
+            <div className="flex items-center space-x-3.5">
+              <div className="p-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-800/50 text-primary">
+                <Code2 size={18} />
+              </div>
+              <div>
+                <h4 className="font-display font-bold text-sm text-zinc-900 dark:text-white group-hover:text-primary transition-colors">
+                  DSA Practice (Java)
+                </h4>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  20+ structured solutions across Arrays, Sorting &amp; Binary Trees / BST
+                </p>
+              </div>
+            </div>
+            <ExternalLink size={14} className="text-zinc-400 group-hover:text-primary transition-colors shrink-0" />
+          </GlassCard>
+        </a>
+      </div>
     </section>
   );
 };
