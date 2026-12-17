@@ -68,7 +68,7 @@ const LoadingScreen = ({ onComplete }) => {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="text-xs md:text-sm tracking-[0.3em] font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary via-zinc-300 to-secondary uppercase mt-2"
             >
-              AI &bull; Cybersecurity &bull; Modern Web
+              Data Engineering &bull; Machine Learning &bull; Full-Stack Web
             </motion.p>
           </div>
         </motion.div>
