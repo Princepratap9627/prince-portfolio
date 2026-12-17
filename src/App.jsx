@@ -7,6 +7,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
+import Services from './components/Services';
 import Projects from './components/Projects';
 import Resume from './components/Resume';
 import Certificates from './components/Certificates';
@@ -14,6 +15,7 @@ import Contact from './components/Contact';
 
 function App() {
   const [isLoading, setIsLoading] = useState(true);
+  const [selectedService, setSelectedService] = useState('Power BI Dashboard');
 
   return (
     <>
@@ -45,10 +47,11 @@ function App() {
                 <Hero />
                 <About />
                 <Skills />
+                <Services onSelectService={setSelectedService} />
                 <Projects />
                 <Resume />
                 <Certificates />
-                <Contact />
+                <Contact selectedService={selectedService} />
               </div>
             </main>
           </motion.div>

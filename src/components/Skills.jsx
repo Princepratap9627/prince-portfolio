@@ -15,19 +15,19 @@ const Skills = () => {
       category: 'AI / ML & Data',
       icon: <BrainCircuit className="text-secondary" size={20} />,
       glow: 'cyan',
-      skills: ['Pandas', 'NumPy', 'Scikit-Learn', 'Matplotlib', 'Seaborn', 'Microsoft Fabric'],
+      skills: ['Power BI', 'DAX', 'Microsoft Fabric', 'Pandas', 'NumPy', 'Scikit-Learn', 'Matplotlib & Seaborn'],
     },
     {
-      category: 'Web Development',
+      category: 'Web & APIs',
       icon: <Globe className="text-primary" size={20} />,
       glow: 'purple',
-      skills: ['HTML', 'CSS', 'React.js', 'Vite', 'Node.js', 'Express.js', 'Flask', 'Tailwind CSS', 'Recharts'],
+      skills: ['React.js', 'Vite', 'Tailwind CSS', 'Flask', 'REST APIs', 'Node.js & Express', 'Recharts'],
     },
     {
       category: 'Tools & Security',
       icon: <Wrench className="text-secondary" size={20} />,
       glow: 'cyan',
-      skills: ['Supabase', 'MongoDB', 'SQLite', 'Scapy', 'Tesseract.js', 'Streamlit', 'Git', 'GitHub'],
+      skills: ['Supabase RLS', 'PostgreSQL', 'MongoDB', 'SQLite', 'Scapy', 'Tesseract.js', 'Git & GitHub'],
     },
   ];
 
@@ -91,7 +91,7 @@ const Skills = () => {
               </div>
 
               {/* Skills List */}
-              <ul className="flex flex-col space-y-3.5 mt-auto">
+              <ul className="flex flex-col space-y-3">
                 {item.skills.map((skill, sIdx) => (
                   <li
                     key={sIdx}

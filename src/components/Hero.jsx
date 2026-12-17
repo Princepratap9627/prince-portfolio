@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, FileText } from 'lucide-react';
+import { ArrowDown, FileText, Briefcase } from 'lucide-react';
 import Orb3D from './Orb3D';
 
 const Hero = () => {
@@ -95,7 +95,7 @@ const Hero = () => {
             variants={itemVariants}
             className="font-display font-medium text-lg sm:text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary leading-snug"
           >
-            Building Data Pipelines, Machine Learning Systems,
+            Building Data Pipelines, Machine Learning Systems,{' '}
             <br className="hidden sm:inline" />
             and Full-Stack Web Applications.
           </motion.h2>
@@ -106,38 +106,51 @@ const Hero = () => {
             className="text-sm sm:text-base text-zinc-500 dark:text-zinc-400 max-w-xl font-light leading-relaxed"
           >
             B.Tech CSE (Data Science) @ GLA University crafting practical analytics, FinTech, and cybersecurity tools.
-            <span className="block mt-2 font-medium text-zinc-700 dark:text-zinc-300">
-              ⚡ Always learning. Always building.
+            <span className="mt-3 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-600 dark:text-emerald-400 text-xs font-medium">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>Available for Freelance Projects &amp; Paid Internships</span>
             </span>
           </motion.p>
 
           {/* CTA Buttons */}
           <motion.div
             variants={itemVariants}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-2"
+            className="flex flex-wrap items-stretch sm:items-center gap-3 w-full sm:w-auto pt-2"
           >
-            {/* View Resume Button with magnetic physics */}
+            {/* Hire Me / Services CTA */}
             <motion.button
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
               transition={{ type: 'spring', stiffness: 400, damping: 15 }}
-              onClick={() => scrollToSection('resume')}
-              className="flex items-center justify-center space-x-2 px-6 py-3 rounded-full bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-900 dark:hover:bg-zinc-100 font-semibold text-sm tracking-wide shadow-xl shadow-primary/10 transition-shadow select-none group cursor-pointer"
+              onClick={() => scrollToSection('services')}
+              className="flex items-center justify-center space-x-2 px-6 py-3 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold text-sm tracking-wide shadow-xl shadow-primary/20 hover:shadow-primary/35 transition-shadow select-none group cursor-pointer"
             >
-              <FileText size={15} className="group-hover:rotate-6 transition-transform" />
-              <span>View Resume</span>
+              <Briefcase size={15} className="group-hover:-translate-y-0.5 transition-transform" />
+              <span>Hire Me / Services</span>
             </motion.button>
 
-            {/* View Projects Button with glow outline */}
+            {/* View Projects Button */}
             <motion.button
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
               transition={{ type: 'spring', stiffness: 400, damping: 15 }}
               onClick={() => scrollToSection('projects')}
-              className="flex items-center justify-center space-x-2 px-6 py-3 rounded-full border border-zinc-200 dark:border-zinc-800 text-zinc-800 dark:text-white bg-transparent hover:bg-zinc-100 dark:hover:bg-zinc-900/50 font-semibold text-sm tracking-wide select-none group cursor-pointer"
+              className="flex items-center justify-center space-x-2 px-6 py-3 rounded-full bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 hover:bg-zinc-900 dark:hover:bg-zinc-100 font-semibold text-sm tracking-wide shadow-md transition-all select-none group cursor-pointer"
             >
               <span>View Projects</span>
               <ArrowDown size={15} className="group-hover:translate-y-1 transition-transform" />
+            </motion.button>
+
+            {/* View Resume Button */}
+            <motion.button
+              whileHover={{ scale: 1.02, y: -2 }}
+              whileTap={{ scale: 0.98 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 15 }}
+              onClick={() => scrollToSection('resume')}
+              className="flex items-center justify-center space-x-2 px-5 py-3 rounded-full border border-zinc-200 dark:border-zinc-800 text-zinc-800 dark:text-white bg-transparent hover:bg-zinc-100 dark:hover:bg-zinc-900/50 font-semibold text-sm tracking-wide select-none group cursor-pointer"
+            >
+              <FileText size={15} className="group-hover:rotate-6 transition-transform" />
+              <span>View Resume</span>
             </motion.button>
           </motion.div>
         </motion.div>

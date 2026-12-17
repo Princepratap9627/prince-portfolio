@@ -13,6 +13,7 @@ const Navbar = () => {
     { name: 'Home', id: 'home' },
     { name: 'About', id: 'about' },
     { name: 'Skills', id: 'skills' },
+    { name: 'Services', id: 'services' },
     { name: 'Projects', id: 'projects' },
     { name: 'Resume', id: 'resume' },
     { name: 'Certificates', id: 'certificates' },
@@ -91,7 +92,7 @@ const Navbar = () => {
               key={link.id}
               href={`#${link.id}`}
               onClick={(e) => handleNavClick(e, link.id)}
-              className={`relative px-4 py-1.5 text-xs font-medium tracking-wider uppercase transition-colors duration-300 ${
+              className={`relative px-3 py-1.5 text-[11px] font-medium tracking-wider uppercase transition-colors duration-300 whitespace-nowrap ${
                 activeSection === link.id
                   ? 'text-zinc-900 dark:text-white'
                   : 'text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white'

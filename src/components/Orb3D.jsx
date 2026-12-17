@@ -57,7 +57,7 @@ const Orb3D = () => {
       const dpr = window.devicePixelRatio || 1;
       const width = canvas.width / dpr;
       const height = canvas.height / dpr;
-      const radius = Math.min(width, height) * 0.38;
+      const radius = Math.min(width, height) * 0.41;
 
       // Safety check: if canvas has no size, wait for next frame
       if (radius < 5 || !isFinite(radius)) {
@@ -81,49 +81,10 @@ const Orb3D = () => {
       mouse.y += (mouse.targetY - mouse.y) * 0.08;
 
       // Gentle vertical float animation
-      const floatY = Math.sin(time * 1.5) * 12;
+      const floatY = Math.sin(time * 1.5) * 10;
       const currentCy = cy + floatY;
 
-      // 1. BACKGLOWS (Drawn outside the orb for lighting dispersion)
-      ctx.save();
-      
-      // Purple glow (left-ish)
-      const purpleGlow = ctx.createRadialGradient(
-        cx - radius * 0.4 + mouse.x * 20, 
-        currentCy - radius * 0.2 + mouse.y * 20, 
-        0, 
-        cx - radius * 0.4 + mouse.x * 20, 
-        currentCy - radius * 0.2 + mouse.y * 20, 
-        radius * 2.2
-      );
-      purpleGlow.addColorStop(0, 'rgba(124, 58, 237, 0.25)');
-      purpleGlow.addColorStop(0.5, 'rgba(124, 58, 237, 0.05)');
-      purpleGlow.addColorStop(1, 'rgba(0, 0, 0, 0)');
-      ctx.fillStyle = purpleGlow;
-      ctx.beginPath();
-      ctx.arc(cx + mouse.x * 10, currentCy + mouse.y * 10, radius * 2.2, 0, Math.PI * 2);
-      ctx.fill();
-
-      // Cyan glow (right-ish)
-      const cyanGlow = ctx.createRadialGradient(
-        cx + radius * 0.4 + mouse.x * 20, 
-        currentCy + radius * 0.4 + mouse.y * 20, 
-        0, 
-        cx + radius * 0.4 + mouse.x * 20, 
-        currentCy + radius * 0.4 + mouse.y * 20, 
-        radius * 2.2
-      );
-      cyanGlow.addColorStop(0, 'rgba(6, 182, 212, 0.2)');
-      cyanGlow.addColorStop(0.5, 'rgba(6, 182, 212, 0.05)');
-      cyanGlow.addColorStop(1, 'rgba(0, 0, 0, 0)');
-      ctx.fillStyle = cyanGlow;
-      ctx.beginPath();
-      ctx.arc(cx + mouse.x * 15, currentCy + mouse.y * 15, radius * 2.2, 0, Math.PI * 2);
-      ctx.fill();
-
-      ctx.restore();
-
-      // 2. ORB CORE (With glass clipping path)
+      // 1. ORB CORE (With glass clipping path — ambient glow handled by blurred CSS layers to avoid canvas box clipping)
       ctx.save();
       ctx.beginPath();
       ctx.arc(cx, currentCy, radius, 0, Math.PI * 2);
@@ -275,9 +236,12 @@ const Orb3D = () => {
 
   return (
     <div className="relative w-full aspect-square max-w-[340px] sm:max-w-[420px] md:max-w-[480px] mx-auto flex items-center justify-center pointer-events-auto">
+      {/* Seamless CSS ambient glows (no rectangular canvas edge) */}
+      <div className="absolute inset-8 rounded-full bg-primary/20 dark:bg-primary/25 blur-[75px] pointer-events-none" />
+      <div className="absolute inset-12 translate-x-6 translate-y-6 rounded-full bg-secondary/15 dark:bg-secondary/20 blur-[75px] pointer-events-none" />
       <canvas
         ref={canvasRef}
-        className="w-full h-full select-none cursor-grab active:cursor-grabbing"
+        className="relative z-10 w-full h-full select-none cursor-grab active:cursor-grabbing bg-transparent"
       />
     </div>
   );
