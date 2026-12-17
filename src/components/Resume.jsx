@@ -68,10 +68,10 @@ const Resume = () => {
   };
 
   const quickHighlights = [
-    { label: 'Microsoft DP-700', value: 'Certified Fabric Data Engineer' },
+    { label: 'Microsoft DP-700', value: 'Fabric Data Engineer' },
     { label: 'NPTEL ELITE (76%)', value: 'IIT Kharagpur · MIS' },
-    { label: 'National Events', value: 'IIT Jodhpur CTF · NIT Delhi' },
-    { label: 'Format', value: '1-Page ATS-Friendly PDF' },
+    { label: 'National Events', value: 'IIT Jodhpur · NIT Delhi' },
+    { label: 'Format', value: '1-Page ATS PDF' },
   ];
 
   const containerVariants = {
@@ -183,19 +183,19 @@ const Resume = () => {
                 <p className="text-[10px] text-zinc-500 dark:text-zinc-400 uppercase tracking-widest mt-1">
                   {resumeDetails.title}
                 </p>
-                <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 text-[10px] text-zinc-500 dark:text-zinc-400 mt-2.5 font-mono">
+                <div className="flex flex-wrap justify-center items-center gap-x-2.5 gap-y-1 text-[10px] text-zinc-500 dark:text-zinc-400 mt-2.5 font-mono">
                   <a href={`mailto:${resumeDetails.email}`} className="hover:text-primary dark:hover:text-secondary transition-colors">
                     {resumeDetails.email}
                   </a>
-                  <span>&bull;</span>
+                  <span className="opacity-40">|</span>
                   <a href="https://www.linkedin.com/in/princepratap9627" target="_blank" rel="noopener noreferrer" className="hover:text-primary dark:hover:text-secondary transition-colors">
-                    linkedin.com/in/princepratap9627
+                    in/princepratap9627
                   </a>
-                  <span>&bull;</span>
+                  <span className="opacity-40">|</span>
                   <a href="https://github.com/Princepratap9627" target="_blank" rel="noopener noreferrer" className="hover:text-primary dark:hover:text-secondary transition-colors">
                     github.com/Princepratap9627
                   </a>
-                  <span>&bull;</span>
+                  <span className="opacity-40">|</span>
                   <span>{resumeDetails.location}</span>
                 </div>
               </div>
