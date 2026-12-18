@@ -130,10 +130,13 @@ const Projects = () => {
     },
     {
       title: 'FINORA – Finance & Budgeting Dashboard',
-      status: 'COMPLETED',
+      status: 'LIVE',
       description: 'Multi-user personal finance and reconciliation app (INR) with Supabase Auth, PostgreSQL RLS, budgets, goals, udhaar tracker, and receipt OCR.',
       tech: ['React', 'Vite', 'Tailwind', 'Supabase', 'Recharts', 'Tesseract.js'],
+      liveUrl: 'https://finora-personal-budgeting-dashboard.vercel.app/',
       githubUrl: 'https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard',
+      previewImage: '/previews/finora-live.png',
+      previewCaption: 'FINORA live deployment on Vercel backed by Supabase Auth and PostgreSQL Row Level Security.',
       glow: 'purple',
       icon: <Wallet className="text-primary" size={22} />,
       badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
@@ -306,7 +309,7 @@ const Projects = () => {
                       className="flex items-center space-x-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-200 hover:text-primary dark:hover:text-secondary transition-colors group cursor-pointer whitespace-nowrap"
                     >
                       <Eye size={14} className="shrink-0" />
-                      <span>{project.showcaseUrl ? 'Preview Report' : 'EDA Chart'}</span>
+                      <span>{project.showcaseUrl ? 'Preview Report' : project.title.startsWith('FINORA') ? 'Preview App' : 'EDA Chart'}</span>
                     </button>
                   )}
 

@@ -25,9 +25,9 @@ const Resume = () => {
     ],
     projects: [
       {
-        title: 'FINORA – Personal Budgeting & Reconciliation Dashboard',
+        title: 'FINORA – Personal Budgeting & Reconciliation (Live App)',
         tech: 'React, Vite, Tailwind, Supabase',
-        url: 'https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard',
+        url: 'https://finora-personal-budgeting-dashboard.vercel.app/',
         points: [
           'Multi-user INR finance app backed by Supabase Auth and PostgreSQL Row Level Security (RLS).',
           'Rule-based merchant categorization, duplicate flagging, Tesseract.js receipt OCR, savings goals & Udhaar ledger.',
