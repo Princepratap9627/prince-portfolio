@@ -55,7 +55,7 @@ const Resume = () => {
         tech: 'Power BI, DAX, Java',
         url: 'https://github.com/Princepratap9627/dsa-practice',
         points: [
-          'Built Sales & Global Superstore Power BI dashboards alongside 24 compiled Java DSA solutions (Arrays, Sorting, Trees).',
+          'Built Sales & Global Superstore Power BI dashboards alongside 27 compiled Java DSA solutions (Arrays, Sorting, Stacks, Trees).',
         ],
       },
     ],

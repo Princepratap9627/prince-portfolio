@@ -136,7 +136,7 @@ const Projects = () => {
       liveUrl: 'https://finora-personal-budgeting-dashboard.vercel.app/',
       githubUrl: 'https://github.com/Princepratap9627/FINORA-Personal-Budgeting-Dashboard',
       previewImage: '/previews/finora-live.png',
-      previewCaption: 'FINORA live deployment on Vercel backed by Supabase Auth and PostgreSQL Row Level Security.',
+      previewCaption: 'FINORA live Overview dashboard on Vercel with 1-click Live Demo, Supabase Auth, and PostgreSQL Row Level Security.',
       glow: 'purple',
       icon: <Wallet className="text-primary" size={22} />,
       badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
@@ -385,7 +385,7 @@ const Projects = () => {
                   DSA Practice (Java)
                 </h4>
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-                  24 compiled solutions across Arrays, Searching, Sorting, Strings &amp; Binary Trees
+                  27 compiled solutions across Arrays, Searching, Sorting, Stacks, Strings &amp; Binary Trees
                 </p>
               </div>
             </div>
