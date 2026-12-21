@@ -74,6 +74,16 @@ const Contact = ({ selectedService = 'Power BI Dashboard' }) => {
     window.open(`mailto:${emailAddress}?subject=${subject}&body=${body}`, '_blank', 'noopener,noreferrer');
   };
 
+  const handleOpenGmail = () => {
+    const subject = encodeURIComponent(`[Portfolio Inquiry] ${formState.projectType} - ${formState.name || 'Client'}`);
+    const body = encodeURIComponent(buildInquiryBody());
+    window.open(
+      `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(emailAddress)}&su=${subject}&body=${body}`,
+      '_blank',
+      'noopener,noreferrer',
+    );
+  };
+
   const handleCopyInquiry = () => {
     navigator.clipboard.writeText(`To: ${emailAddress}\nSubject: [Portfolio Inquiry] ${formState.projectType}\n\n${buildInquiryBody()}`);
     setInquiryCopied(true);
@@ -199,6 +209,14 @@ const Contact = ({ selectedService = 'Power BI Dashboard' }) => {
                   >
                     <span>Send Inquiry</span>
                     <Send size={13} />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleOpenGmail}
+                    className="inline-flex items-center space-x-1.5 px-4 py-2.5 rounded-xl border border-zinc-200/50 dark:border-zinc-800 text-xs font-medium text-zinc-700 dark:text-zinc-200 hover:border-primary/50 hover:text-primary dark:hover:border-secondary/50 dark:hover:text-secondary transition-colors cursor-pointer"
+                  >
+                    <Mail size={13} />
+                    <span>Open Gmail</span>
                   </button>
                   <button
                     type="button"

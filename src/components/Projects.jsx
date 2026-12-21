@@ -152,6 +152,9 @@ const Projects = () => {
       description: 'Enterprise Endpoint Detection and Response (EDR) platform designed as a SOC dashboard for threat logging, intrusion detection, and real-time host telemetry auditing.',
       tech: ['Python', 'Flask', 'SQLite', 'Scapy', 'JavaScript'],
       githubUrl: 'https://github.com/Princepratap9627/RAKSHAK-EDR',
+      previewImage: '/previews/rakshak-soc.png',
+      previewLabel: 'Preview SOC',
+      previewCaption: 'RAKSHAK-EDR Security Operations Center HUD: Real-time Threat Log Database, RBAC access control, host telemetry, and AI risk assessment.',
       glow: 'cyan',
       icon: <Shield className="text-secondary" size={22} />,
       badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
@@ -204,7 +207,8 @@ const Projects = () => {
       status: 'SHOWCASE',
       description: 'Interactive Power BI dashboards built during GLA University Bootcamp analyzing profit margins, regional performance, and customer segments across Global Superstore datasets.',
       tech: ['Power BI', 'DAX', 'Data Modeling', 'Data Visualization'],
-      showcaseUrl: 'https://www.linkedin.com/in/princepratap9627/details/featured/',
+      showcaseUrl: 'https://github.com/Princepratap9627/fabric-medallion-retail-etl/tree/main/powerbi',
+      showcaseLabel: 'DAX & Repo',
       previewImage: '/previews/powerbi-superstore.jpg',
       previewCaption: 'Global Superstore Power BI Dashboard — Market & Category Profit Breakdown (GLA University Bootcamp).',
       glow: 'cyan',
@@ -361,7 +365,7 @@ const Projects = () => {
                       className="flex items-center space-x-1.5 text-xs font-semibold text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-white transition-colors group cursor-pointer ml-auto whitespace-nowrap"
                     >
                       <ExternalLink size={14} className="shrink-0" />
-                      <span>View Showcase</span>
+                      <span>{project.showcaseLabel || 'View Showcase'}</span>
                     </a>
                   )}
 
