@@ -84,12 +84,12 @@ const Projects = () => {
       icon: <Database className="text-secondary" size={22} />,
       badgeColor: 'bg-cyan-500/10 text-cyan-500 border-cyan-500/20',
       visual: (
-        <div className="w-full h-32 bg-zinc-950/75 dark:bg-black/55 rounded-xl p-4 flex flex-col justify-between border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[10px] font-mono text-left select-none">
-          <div className="flex justify-between items-center border-b border-zinc-800 pb-1.5">
+        <div className="w-full min-h-32 sm:h-32 bg-zinc-950/75 dark:bg-black/55 rounded-xl p-4 flex flex-col justify-between gap-2.5 sm:gap-0 border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[10px] font-mono text-left select-none">
+          <div className="flex flex-wrap justify-between items-center gap-1 border-b border-zinc-800 pb-1.5">
             <span className="text-secondary font-bold uppercase tracking-wider">MEDALLION ARCHITECTURE · STAR SCHEMA</span>
             <span className="text-emerald-400">0 ORPHAN FKs</span>
           </div>
-          <div className="grid grid-cols-4 gap-2 py-1 text-center">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 py-1 text-center">
             <div className="rounded-lg bg-zinc-900/90 border border-zinc-800 px-2 py-1.5">
               <div className="text-[9px] text-zinc-400">BRONZE</div>
               <div className="text-xs font-bold text-violet-400">1,220</div>
