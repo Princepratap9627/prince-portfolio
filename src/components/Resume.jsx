@@ -51,11 +51,11 @@ const Resume = () => {
         ],
       },
       {
-        title: 'Power BI Sales & Superstore Analytics & Java DSA Repo',
-        tech: 'Power BI, DAX, Java',
-        url: 'https://github.com/Princepratap9627/dsa-practice',
+        title: 'Fabric Medallion Retail ETL & Power BI Analytics',
+        tech: 'Python, SQL, PySpark, Power BI, DAX',
+        url: 'https://github.com/Princepratap9627/fabric-medallion-retail-etl',
         points: [
-          'Built Sales & Global Superstore Power BI dashboards alongside 27 compiled Java DSA solutions (Arrays, Sorting, Stacks, Trees).',
+          'Built Bronze-to-Silver quarantine/dedup & Gold Star Schema ETL (1,200 fact rows), T-SQL window analytics & DAX measures alongside 30 Java DSA solutions.',
         ],
       },
     ],

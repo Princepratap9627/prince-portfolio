@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Terminal, Wallet, Shield, TrendingDown, BarChart3, Gamepad2, Code2, X, Eye } from 'lucide-react';
+import { ExternalLink, Terminal, Wallet, Shield, TrendingDown, BarChart3, Gamepad2, Code2, X, Eye, Database } from 'lucide-react';
 import GlassCard from './GlassCard';
 
 // Custom GitHub Icon compatible with Lucide specs
@@ -70,6 +70,46 @@ const Projects = () => {
   const [previewModal, setPreviewModal] = useState(null);
 
   const projectsData = [
+    {
+      title: 'Fabric Medallion Retail ETL & BI Lakehouse',
+      status: 'DP-700',
+      fullSpan: true,
+      description: 'End-to-end Bronze → Silver (Quarantine & Dedup) → Gold Star Schema ETL pipeline in Python & SQL with a reference Microsoft Fabric PySpark notebook and Power BI DAX library.',
+      tech: ['Microsoft Fabric', 'Python', 'SQL', 'PySpark', 'Star Schema', 'Power BI', 'DAX'],
+      githubUrl: 'https://github.com/Princepratap9627/fabric-medallion-retail-etl',
+      previewImage: '/previews/medallion-overview.png',
+      previewLabel: 'Pipeline Chart',
+      previewCaption: 'Medallion Retail Lakehouse: 1,220 Bronze rows -> 5 Quarantined + 15 Deduped -> 1,200 Gold Fact rows (INR 247.10L Revenue, 29.91% Margin).',
+      glow: 'cyan',
+      icon: <Database className="text-secondary" size={22} />,
+      badgeColor: 'bg-cyan-500/10 text-cyan-500 border-cyan-500/20',
+      visual: (
+        <div className="w-full h-32 bg-zinc-950/75 dark:bg-black/55 rounded-xl p-4 flex flex-col justify-between border border-zinc-200/5 dark:border-zinc-800/30 overflow-hidden text-[10px] font-mono text-left select-none">
+          <div className="flex justify-between items-center border-b border-zinc-800 pb-1.5">
+            <span className="text-secondary font-bold uppercase tracking-wider">MEDALLION ARCHITECTURE · STAR SCHEMA</span>
+            <span className="text-emerald-400">0 ORPHAN FKs</span>
+          </div>
+          <div className="grid grid-cols-4 gap-2 py-1 text-center">
+            <div className="rounded-lg bg-zinc-900/90 border border-zinc-800 px-2 py-1.5">
+              <div className="text-[9px] text-zinc-400">BRONZE</div>
+              <div className="text-xs font-bold text-violet-400">1,220</div>
+            </div>
+            <div className="rounded-lg bg-zinc-900/90 border border-zinc-800 px-2 py-1.5">
+              <div className="text-[9px] text-zinc-400">QUARANTINED</div>
+              <div className="text-xs font-bold text-rose-400">5 Dirty</div>
+            </div>
+            <div className="rounded-lg bg-zinc-900/90 border border-zinc-800 px-2 py-1.5">
+              <div className="text-[9px] text-zinc-400">DEDUPED</div>
+              <div className="text-xs font-bold text-amber-400">15 Dups</div>
+            </div>
+            <div className="rounded-lg bg-zinc-900/90 border border-zinc-800 px-2 py-1.5">
+              <div className="text-[9px] text-zinc-400">GOLD FACT</div>
+              <div className="text-xs font-bold text-emerald-400">1,200</div>
+            </div>
+          </div>
+        </div>
+      ),
+    },
     {
       title: 'Employee Attrition Risk Analysis',
       status: 'LIVE',
@@ -248,7 +288,7 @@ const Projects = () => {
         className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"
       >
         {projectsData.map((project, idx) => (
-          <motion.div key={idx} variants={cardReveal}>
+          <motion.div key={idx} variants={cardReveal} className={project.fullSpan ? 'md:col-span-2' : ''}>
             <TiltCard glowColor={project.glow}>
               <div>
                 {/* Header Icon + Status */}
@@ -309,7 +349,7 @@ const Projects = () => {
                       className="flex items-center space-x-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-200 hover:text-primary dark:hover:text-secondary transition-colors group cursor-pointer whitespace-nowrap"
                     >
                       <Eye size={14} className="shrink-0" />
-                      <span>{project.showcaseUrl ? 'Preview Report' : project.title.startsWith('FINORA') ? 'Preview App' : 'EDA Chart'}</span>
+                      <span>{project.previewLabel || (project.showcaseUrl ? 'Preview Report' : project.title.startsWith('FINORA') ? 'Preview App' : 'EDA Chart')}</span>
                     </button>
                   )}
 
@@ -385,7 +425,7 @@ const Projects = () => {
                   DSA Practice (Java)
                 </h4>
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-                  27 compiled solutions across Arrays, Searching, Sorting, Stacks, Strings &amp; Binary Trees
+                  30 compiled solutions across Arrays, Searching, Sorting, Stacks, Strings &amp; Binary Trees
                 </p>
               </div>
             </div>
