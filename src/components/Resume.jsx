@@ -55,7 +55,7 @@ const Resume = () => {
         tech: 'Python, SQL, PySpark, Power BI, DAX',
         url: 'https://github.com/Princepratap9627/fabric-medallion-retail-etl',
         points: [
-          'Built Bronze-to-Silver quarantine/dedup & Gold Star Schema ETL (1,200 fact rows), T-SQL window analytics & DAX measures alongside 30 Java DSA solutions.',
+          'Built Bronze-to-Silver quarantine/dedup & Gold Star Schema ETL (1,200 fact rows), T-SQL window analytics & DAX measures alongside 35 Java DSA solutions.',
         ],
       },
     ],

@@ -429,7 +429,7 @@ const Projects = () => {
                   DSA Practice (Java)
                 </h4>
                 <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-                  30 compiled solutions across Arrays, Searching, Sorting, Stacks, Strings &amp; Binary Trees
+                  35 compiled solutions across Arrays, Searching, Sorting, Stacks, Strings &amp; Binary Trees
                 </p>
               </div>
             </div>
